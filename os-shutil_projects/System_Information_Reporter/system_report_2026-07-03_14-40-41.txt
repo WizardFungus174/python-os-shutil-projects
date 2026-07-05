@@ -1,0 +1,15 @@
+========================================
+SYSTEM INFORMATION REPORT
+========================================
+Date & Time : 03-07-2026 14:40:35
+Current Working Directory : C:\Users\user\Desktop\python projects 
+Python Version : 3.13.14 
+Operating System : Windows
+Release : 11
+Version : 10.0.26200
+Machine : AMD64
+Processor : AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD
+
+Total Storage : 488.28 GB
+Used Storage  : 111.08 GB
+Free Storage  : 377.20 GB
